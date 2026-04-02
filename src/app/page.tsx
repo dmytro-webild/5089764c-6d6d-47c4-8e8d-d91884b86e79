@@ -55,17 +55,17 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263534.jpg",          imageAlt: "Modern wooden deck with premium finishes"},
+          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263534.jpg?_wi=1",          imageAlt: "Modern wooden deck with premium finishes"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698456.jpg",          imageAlt: "Spacious multi-level deck architecture"},
+          imageSrc: "http://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698456.jpg?_wi=1",          imageAlt: "Spacious multi-level deck architecture"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302618.jpg",          imageAlt: "Custom composite deck outdoor living space"},
+          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302618.jpg?_wi=1",          imageAlt: "Custom composite deck outdoor living space"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/man-sea-fear-bridge-violence-health_1428-703.jpg",          imageAlt: "Professional full deck renovation project"},
+          imageSrc: "http://img.b2bpic.net/free-photo/man-sea-fear-bridge-violence-health_1428-703.jpg?_wi=1",          imageAlt: "Professional full deck renovation project"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg",          imageAlt: "Cedar wood deck design with evening lighting"},
+          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg?_wi=1",          imageAlt: "Cedar wood deck design with evening lighting"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg",          imageAlt: "Mixed material backyard deck construction"},
+          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg?_wi=1",          imageAlt: "Mixed material backyard deck construction"},
       ]}
       mediaAnimation="blur-reveal"
     />
@@ -105,10 +105,10 @@ export default function LandingPage() {
           imageSrc: "http://img.b2bpic.net/free-photo/wooden-terrace-resort-filter-restaurant_1203-6276.jpg"},
         {
           id: "s4",          title: "Patio & Hardscape Integration",          tags: ["Hardscaping", "Exterior"],
-          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg?_wi=2"},
         {
           id: "s5",          title: "Custom Deck Lighting & Railings",          tags: ["Finishings", "Safety"],
-          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg"},
+          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg?_wi=2"},
       ]}
       title="Our Expert Services"
       description="Premium solutions for every stage of your outdoor project."
@@ -123,17 +123,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "p1",          name: "Modern Backyard Retreat",          price: "Custom Quote",          variant: "Premium Wood",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263534.jpg"},
+          id: "p1",          name: "Modern Backyard Retreat",          price: "Custom Quote",          variant: "Premium Wood",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263534.jpg?_wi=2"},
         {
-          id: "p2",          name: "Spacious Elevated Patio",          price: "Custom Quote",          variant: "Multi-Level",          imageSrc: "http://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698456.jpg"},
+          id: "p2",          name: "Spacious Elevated Patio",          price: "Custom Quote",          variant: "Multi-Level",          imageSrc: "http://img.b2bpic.net/free-photo/rustic-deck-with-patio-furniture-vegetation_23-2150698456.jpg?_wi=2"},
         {
-          id: "p3",          name: "Luxury Outdoor Deck",          price: "Custom Quote",          variant: "Composite",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302618.jpg"},
+          id: "p3",          name: "Luxury Outdoor Deck",          price: "Custom Quote",          variant: "Composite",          imageSrc: "http://img.b2bpic.net/free-photo/photorealistic-wooden-house-with-timber-structure_23-2151302618.jpg?_wi=2"},
         {
-          id: "p4",          name: "Transformation Reno",          price: "Custom Quote",          variant: "Full Reno",          imageSrc: "http://img.b2bpic.net/free-photo/man-sea-fear-bridge-violence-health_1428-703.jpg"},
+          id: "p4",          name: "Transformation Reno",          price: "Custom Quote",          variant: "Full Reno",          imageSrc: "http://img.b2bpic.net/free-photo/man-sea-fear-bridge-violence-health_1428-703.jpg?_wi=2"},
         {
-          id: "p5",          name: "Intimate Cedar Space",          price: "Custom Quote",          variant: "Cedar",          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg"},
+          id: "p5",          name: "Intimate Cedar Space",          price: "Custom Quote",          variant: "Cedar",          imageSrc: "http://img.b2bpic.net/free-photo/terrace-with-wooden-table-plants_1137-267.jpg?_wi=3"},
         {
-          id: "p6",          name: "Modern Oasis Project",          price: "Custom Quote",          variant: "Mixed Materials",          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg"},
+          id: "p6",          name: "Modern Oasis Project",          price: "Custom Quote",          variant: "Mixed Materials",          imageSrc: "http://img.b2bpic.net/free-photo/flat-lay-blanket-wooden-table_23-2148234221.jpg?_wi=3"},
       ]}
       title="Our Craftsmanship"
       description="View some of our recent custom deck projects and transformations."
